@@ -3,7 +3,7 @@
 ## Project objective
 Sales forecasting and demand planning play an important role in retail business operations. Accurate demand forecasts help businesses maintain optimal inventory levels, reduce potential stockouts, avoid excess inventory, and make informed replenishment decisions. This project focuses on analyzing historical retail sales data to understand sales patterns, identify product demand trends, evaluate inventory availability, and develop a data-driven approach to sales forecasting and demand planning.
 
-  ## Dataset Used
+
 
   ## Questions
   - What is the total sales revenue?
