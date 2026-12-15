@@ -1,10 +1,7 @@
 # Sales-Forecasting-Demand-Planning-Analysis
 
 ## Project objective
-- Analyzed 76000+ retail sales records using Python, performing data cleaning, preprocessing and EDA to identify sales trends, seasonal patterns and product demand behavior , with AI-assisted analytical workflows.
-- Developed and evaluated time-series forecasting models, including Naive Forecasting, to predict future product demand and compare forecasting performance.
-- Performed chronological forecast validation using MAE, RMSE and WAPE, identifying the best-performing model with a WAPE and assessing inventory levels for potential stock out risks.
-- Built an interactive Power BI dashboard featuring sales KPI's, actual Vs. forecast comparisons, product performance, forecast accuracy and inventory insights to support demand planning and replenishment decisions.
+Sales forecasting and demand planning play an important role in retail business operations. Accurate demand forecasts help businesses maintain optimal inventory levels, reduce potential stockouts, avoid excess inventory, and make informed replenishment decisions. This project focuses on analyzing historical retail sales data to understand sales patterns, identify product demand trends, evaluate inventory availability, and develop a data-driven approach to sales forecasting and demand planning.
 
   ## Dataset Used
 
@@ -23,6 +20,19 @@
   - Which product categories require greater attention?
   - How can promotional activities influence sales demand?
 
-## Project Workflow
-
-## Final Conclusion
+## Process
+- **Data Collection & Understanding**: Imported and explored 76,000+ retail sales records to understand the dataset structure, variables, and business requirements.
+- **Data Cleaning & Preprocessing:** Used Python (Pandas and NumPy) to check data quality, handle missing values, remove duplicates where necessary, and prepare the dataset.
+- **Feature Engineering:** Created date-based features, sales metrics, 30-day demand averages, safety stock, reorder points, and inventory risk indicators.
+- **Exploratory Data Analysis:** Analyzed sales trends, product demand, regional performance, seasonality, and inventory patterns.
+- **Demand Forecasting:** Planned to develop and compare Seasonal Naïve, Holt-Winters, and SARIMA models using chronological validation.
+- **Inventory Analysis:** Evaluated inventory availability and estimated replenishment requirements using demand patterns and assumed lead times.
+- **Dashboard Development:** Planned an interactive Power BI dashboard to monitor sales KPIs, forecast performance, product demand, and inventory risks.
+  
+## Insights
+- **Category Performance:** Groceries recorded the highest sales volume, contributing approximately 46.32% of total units sold.
+- **Regional Performance:** North was the leading region, contributing approximately 39.71% of total units sold.
+- **Sales Trends:** August 2022 recorded the highest monthly sales volume, while February 2023 recorded the lowest.
+- **Inventory Risk:** Approximately 85.95% of observations were classified as At Risk based on the current assumed reorder-point calculations.
+- **Demand Planning:** Safety stock, reorder points, and estimated inventory coverage provide useful indicators for prioritizing inventory reviews.
+- **Forecasting:** Model comparison and forecast accuracy evaluation are planned to identify the most suitable model for future demand prediction.
