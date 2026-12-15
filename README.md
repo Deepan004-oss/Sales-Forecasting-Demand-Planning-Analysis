@@ -6,4 +6,23 @@
 - Performed chronological forecast validation using MAE, RMSE and WAPE, identifying the best-performing model with a WAPE and assessing inventory levels for potential stock out risks.
 - Built an interactive Power BI dashboard featuring sales KPI's, actual Vs. forecast comparisons, product performance, forecast accuracy and inventory insights to support demand planning and replenishment decisions.
 
-  ##
+  ## Dataset Used
+
+  ## Questions
+  - What is the total sales revenue?
+  - How many units have been sold?
+  - Which product category generates the highest sales volume?
+  - How do sales change over time?
+  - What is the average selling price?
+  - How much discount is given?
+  - How do actual sales compare with forecasted sales?
+  - Which forecasting model performs best?
+  - Which products have fluctuating demand?
+  - What is the current inventory availability?
+  - Which products may require immediate replenishment?
+  - Which product categories require greater attention?
+  - How can promotional activities influence sales demand?
+
+## Project Workflow
+
+## Final Conclusion
